@@ -1,4 +1,4 @@
-<img width="777" height="540" alt="image" src="https://github.com/user-attachments/assets/c5fb7f55-ca4e-4b7a-8dd5-ddfbbec6291f" />
+<img width="1344" height="756" alt="Cover" src="https://github.com/user-attachments/assets/7d0b5bec-fd62-4945-9c9f-18d623661a7f" />
 
 # ToDo:
 
