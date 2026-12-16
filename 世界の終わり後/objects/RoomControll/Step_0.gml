@@ -1,5 +1,7 @@
 
-if (!schon_geloescht1 && instance_number(enemy_lary) == 0 && global.curent_room == Battle1) 
+if (!schon_geloescht1 && instance_number(enemy_lary) == 0
+    && instance_number(obj_gegner1) == 0 && instance_number(obj_gegner2) == 0
+    && global.curent_room == Battle1)
 {
     instance_destroy(sealed_door1);
     schon_geloescht1 = true;

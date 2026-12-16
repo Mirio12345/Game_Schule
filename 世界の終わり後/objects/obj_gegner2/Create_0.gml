@@ -1,0 +1,26 @@
+hp = 40;
+move_speed = 1.1;
+aggro_range = 2000;
+attack_range = 34;
+attack_damage = 8;
+attack_cooldown = 0;
+hit_frame = 3;
+hit_done = false;
+state = "idle";
+facing = 3;
+anim_frame = 0;
+image_alpha = 1;
+image_xscale = 1.4;
+image_yscale = 1.4;
+
+idle_sprite = spr_gegner2_idle;
+walk_sprite = spr_gegner2_walk;
+attack_sprite = spr_gegner2_attack;
+death_sprite = spr_gegner2_death;
+current_sprite = idle_sprite;
+frames_idle = 6;
+frames_walk = 8;
+frames_attack = 6;
+frames_death = 6;
+image_index = 0;
+image_speed = 0;
