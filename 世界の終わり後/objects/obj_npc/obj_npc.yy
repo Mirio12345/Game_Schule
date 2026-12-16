@@ -10,8 +10,8 @@
   "name":"obj_npc",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"NPC shit",
+    "path":"folders/Objects/NPC shit.yy",
   },
   "parentObjectId":{
     "name":"Wall_class",
