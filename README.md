@@ -1,3 +1,5 @@
+<img width="1344" height="756" alt="Cover" src="https://github.com/user-attachments/assets/7d0b5bec-fd62-4945-9c9f-18d623661a7f" />
+
 # ToDo:
 
 ## David:

@@ -23,3 +23,11 @@ for (var i = 0; i < spawn_count; i++) {
 	enemy_lary.image_xscale = 1.6;
     enemy_lary.image_yscale = 1.4;
 }
+
+if (irandom(99) < 33) {
+    instance_create_layer(192, 192, "Instances_1", obj_gegner1);
+}
+
+if (irandom(99) < 33) {
+    instance_create_layer(1088, 448, "Instances_1", obj_gegner2);
+}
