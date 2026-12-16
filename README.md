@@ -19,7 +19,7 @@
 ## Projekt-Titel: 世界の終わり後 (Sekai no owari ato) – „Nach dem Weltende“
 ## Kapitel1:
 
- Cut Scene Maybe wo der main vom coma aufwacht 
+ Cut Scene Maybe wo der main vom coma aufwacht ✔
 
  Bazzar 
  - Händler ✔ (Dialog, Shop-UI folgt)
